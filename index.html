@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CIPET – Central Institute of Petrochemical Engineering & Technology</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #f4f6f8; color: #333; }
+
+    header {
+      background: #003366;
+      color: #fff;
+      padding: 20px 10%;
+    }
+
+    header h1 { font-size: 28px; }
+    header p { margin-top: 5px; font-size: 14px; }
+
+    nav {
+      background: #002244;
+      padding: 10px 10%;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1200x400');
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .hero h2 { font-size: 36px; margin-bottom: 10px; }
+    .hero p { font-size: 16px; }
+
+    .section {
+      padding: 50px 10%;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #003366;
+    }
+
+    .teachers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .teacher-card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .teacher-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .teacher-card h3 { font-size: 18px; }
+    .teacher-card p { font-size: 14px; color: #666; }
+
+    .about {
+      background: #fff;
+      border-radius: 8px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      line-height: 1.6;
+    }
+
+    footer {
+      background: #002244;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 22px; }
+      .hero h2 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CIPET</h1>
+    <p>Central Institute of Petrochemical Engineering & Technology</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Faculty</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome to CIPET</h2>
+    <p>Excellence in Petrochemical Engineering and Technology Education</p>
+  </section>
+
+  <section class="section">
+    <h2>Our Faculty</h2>
+    <div class="teachers">
+      <div class="teacher-card">
+        <img src="https://via.placeholder.com/150" alt="Teacher">
+        <h3>Dr. A. Kumar</h3>
+        <p>Professor – Polymer Engineering</p>
+      </div>
+      <div class="teacher-card">
+        <img src="https://via.placeholder.com/150" alt="Teacher">
+        <h3>Ms. R. Sharma</h3>
+        <p>Assistant Professor – Plastic Technology</p>
+      </div>
+      <div class="teacher-card">
+        <img src="https://via.placeholder.com/150" alt="Teacher">
+        <h3>Mr. S. Verma</h3>
+        <p>Lecturer – Mechanical Engineering</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>About CIPET</h2>
+    <div class="about">
+      <p>
+        CIPET (Central Institute of Petrochemical Engineering & Technology) is a premier national institution
+        dedicated to academic excellence and skill development in the field of petrochemicals, plastics,
+        and allied industries. The institute provides high-quality education, training, and research
+        opportunities to students across India.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 CIPET – Central Institute of Petrochemical Engineering & Technology
+  </footer>
+
+</body>
+  </html>
